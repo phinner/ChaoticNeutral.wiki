@@ -9,7 +9,7 @@ The main server files (named server-release.jar) can be downloaded from [here](h
 
 ### Step 2) Setting up the server files:  
 In order to run the server, one must execute the server-release.jar. Before doing so, it is recommended to place the server on a empty folder.  
-For installation of Mods, Custom Maps and more check step ##.
+For installation of [Mods](https://github.com/topics/mindustry-mod), [Custom Maps](https://steamcommunity.com/workshop/browse/?appid=1127400&requiredtags[]=map) and more check step [#5](#5-setting-up-server-v50).
 
 ### Step 3) Dependencies:
 In order for the server to run, [Java RE/JDK 1.8](https://www.oracle.com/java/technologies/javase-jre8-downloads.html) must be installed.  
@@ -23,7 +23,7 @@ There are a few ways from running your server.
 cd ([windows](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/cd)/[linux](https://linuxize.com/post/linux-cd-command/) to the server directory. Use Java command `Java -jar server-release.jar` and watch the server start up. 
  
 **(Windows) Batch file:**  
-A Batch file can be used to run servers. A batch file can be coded such that it runs the server once or relaunches every time the Mindustry Server crashes.  
+A [Batch file](https://www.windowscentral.com/how-create-and-run-batch-file-windows-10) can be used to run servers. A batch file can be coded such that it runs the server once or relaunches every time the Mindustry Server crashes.  
 \* Must be placed in the same folder as server-release.jar  
 Launch once example [here](https://www.google.com).
 Automatic Relaunch example [here](https://www.google.com).
@@ -54,6 +54,19 @@ The config folder should contain:
 maps folder - Place Custom Maps here so they appear in the map rotation.  
 mods folder - Place Plugins and/or Mods here.  
 \* If Modded, Players require the mods to be installed before being able to join.
+
+### 6) Starting Mindustry server:
+To start a Mindsutry server, one msut first start the server, then host a map and gamemode.  
+**Manual:**  
+To Manually host a map, use command `host <mapName> [gamemode/survival if empty]` to host Mindustry server.  
+Use command `maps` to get a list of map names.  
+Game modes include Survival, Attack, PVP and Sandbox.  
+
+**Automatic [Advanced]:**  
+To automatically host a map, a special command must be used.  
+The configuration `startCommands` in `config` allows the server to run a sequence of commands upon being launched.  
+e.g. `config startCommands host <mapName> [gamemode]` `config startCommands Tendrils survival`
+
 
 ## Local server should be good to go!
 Your local mindustry server should now be good to go! Players on your same network should be able to join.  
