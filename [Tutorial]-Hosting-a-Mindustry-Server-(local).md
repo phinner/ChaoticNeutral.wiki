@@ -25,8 +25,8 @@ cd ([windows](https://docs.microsoft.com/en-us/windows-server/administration/win
 **(Windows) Batch file:**  
 A [Batch file](https://www.windowscentral.com/how-create-and-run-batch-file-windows-10) can be used to run servers. A batch file can be coded such that it runs the server once or relaunches every time the Mindustry Server crashes.  
 \* Must be placed in the same folder as server-release.jar  
-Launch once example [here](https://www.google.com).
-Automatic Relaunch example [here](https://www.google.com).
+Launch once example [here](https://github.com/L0615T1C5-216AC-9437/ChaoticNeutral/blob/master/wiki/tutorials/%5BTutorial%5D%20Hosting%20a%20Mindustry%20Server%20(local)/server.bat).  
+Automatic Relaunch example [here](https://github.com/L0615T1C5-216AC-9437/ChaoticNeutral/blob/master/wiki/tutorials/%5BTutorial%5D%20Hosting%20a%20Mindustry%20Server%20(local)/server%20auto.bat).
 
 **(Linux) Scripts:**  
 A Script can be used to run servers. A Script can be coded such that it runs the server once or relaunches every time the Mindustry Server crashes.  
