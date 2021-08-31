@@ -37,7 +37,7 @@ Automatic Relaunch example [here](https://github.com/Anuken/Mindustry/blob/maste
 A Java program can be used to run servers. A java program can be used to Automatically manage server files.  
 Possibilities include: Running Server with higher Priority, Managing: Maps, Plugins, Mods and Rules.  
 
-### 5) Setting up server: (v5.0)
+### 5) Setting up server:
 Now that your server can run, we must set it up.  
 **Basic:**  
 Use the following commands in server console to configure your server.  
