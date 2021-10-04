@@ -35,4 +35,4 @@ You can also change the packets name (folder inside `src/`) to whatever you like
 
 Now that the mod has been set up, you can start looking inside Mindustry's src for methods you may want to use.
 Some files you can search include but are not limited to `Call.java`, `Vars.java`, `Events.java` (`EventType.java`) and `Groups.java`.  
-Go [here](FrequentlyUsedMethods.md) to find Frequently Used Methods.
+Go [here](https://github.com/L0615T1C5-216AC-9437/ChaoticNeutral/blob/master/wiki/tutorials/%5BTutorial%5D%20Creating%20a%20Mod/FrequentlyUsedMethods.md) to find Frequently Used Methods.
