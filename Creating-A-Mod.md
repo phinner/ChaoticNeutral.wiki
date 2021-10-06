@@ -24,7 +24,7 @@ It is really important you try to compile the Mod Template before you start modi
 This way you can make sure you can compile working code instead of troubleshooting whether your code is causing compile to fail.
 
 Steps on how to compile can be found in the Mod Template's Readme.md  
-If no instructions are provided, you can look inside the build.gradle for any tasks such as jar, dist, deploy, etc. and use the terminal command `gradle <task>`.  
+If no instructions are provided, you can look inside the build.gradle for any tasks such as jar, dist, deploy, etc. and use the terminal command `gradlew <task>`.  
 You should find your mod file in `<modDirectory>/build/libs/`.
 
 ### Step 4) Time to modify
