@@ -1,4 +1,3 @@
-## Notice:
 ## Creating a Java Server Plugin
 **Complete the [Creating a Java Mod](../wiki/%5BTutorial%5D-Creating-a-Java-Mod) Steps 1-4**.
 ### Adding custom commands
